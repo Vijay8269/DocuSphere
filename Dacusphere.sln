@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{C93D02CD-44C4-43A4-B107-53FDD999DFF5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docs", "docs", "{B742A779-EA05-4500-8FA4-68F15A86348F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocuSphere.API", "src\DocuSphere.API\DocuSphere.API.csproj", "{5406F797-B314-4CCE-A87E-7422784E6885}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocuSphere.Domain", "DocuSphere.Domain\DocuSphere.Domain.csproj", "{645974D8-0C1C-4450-A220-D2CCB61E3C87}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocuSphere.Application", "DocuSphere.Application\DocuSphere.Application.csproj", "{F2E009E1-94CB-44B1-AD30-F86C92BDBC33}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocuSphere.Infrastructure", "DocuSphere.Infrastructure\DocuSphere.Infrastructure.csproj", "{18D6FBC9-FD89-40D8-A952-AE8AF067E0F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocuSphere.Tests", "DocuSphere.Tests\DocuSphere.Tests.csproj", "{004F8868-512F-4376-9D80-9D0F736C5293}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5406F797-B314-4CCE-A87E-7422784E6885}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5406F797-B314-4CCE-A87E-7422784E6885}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5406F797-B314-4CCE-A87E-7422784E6885}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5406F797-B314-4CCE-A87E-7422784E6885}.Release|Any CPU.Build.0 = Release|Any CPU
+		{645974D8-0C1C-4450-A220-D2CCB61E3C87}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{645974D8-0C1C-4450-A220-D2CCB61E3C87}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{645974D8-0C1C-4450-A220-D2CCB61E3C87}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{645974D8-0C1C-4450-A220-D2CCB61E3C87}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2E009E1-94CB-44B1-AD30-F86C92BDBC33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2E009E1-94CB-44B1-AD30-F86C92BDBC33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2E009E1-94CB-44B1-AD30-F86C92BDBC33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2E009E1-94CB-44B1-AD30-F86C92BDBC33}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18D6FBC9-FD89-40D8-A952-AE8AF067E0F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18D6FBC9-FD89-40D8-A952-AE8AF067E0F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18D6FBC9-FD89-40D8-A952-AE8AF067E0F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18D6FBC9-FD89-40D8-A952-AE8AF067E0F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{004F8868-512F-4376-9D80-9D0F736C5293}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{004F8868-512F-4376-9D80-9D0F736C5293}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{004F8868-512F-4376-9D80-9D0F736C5293}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{004F8868-512F-4376-9D80-9D0F736C5293}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5406F797-B314-4CCE-A87E-7422784E6885} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{645974D8-0C1C-4450-A220-D2CCB61E3C87} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{F2E009E1-94CB-44B1-AD30-F86C92BDBC33} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{18D6FBC9-FD89-40D8-A952-AE8AF067E0F2} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{004F8868-512F-4376-9D80-9D0F736C5293} = {C93D02CD-44C4-43A4-B107-53FDD999DFF5}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5E8B51B4-7287-40E5-890A-7C9D9AAF1731}
+	EndGlobalSection
+EndGlobal
